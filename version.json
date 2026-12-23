@@ -1,1 +1,1 @@
-{"version": "1.0.8", "versionCode": 108, "date": "2026-12-23", "notes": "· K线修复：触摸十字线不再跳走、拖动/缩放正常\n· 顶部价格不随周/月周期变，指数不带美元符号\n· 周期栏不再溢出，高低点标注，最新价标签", "apk_url": "https://cdn.jsdelivr.net/gh/azhi666777/xuangu-data@72c109f23589/xuangu.apk"}
+{"version": "1.0.9", "versionCode": 109, "date": "2026-12-23", "notes": "· 美股K线修复：换东财前复权数据源（腾讯美股接口只返回2根）\n· 更新弹窗多源重试，发版必弹窗", "apk_url": "https://cdn.jsdelivr.net/gh/azhi666777/xuangu-data@b1c3bb633b36/xuangu.apk"}
