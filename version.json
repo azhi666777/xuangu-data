@@ -1,1 +1,1 @@
-{"version": "1.0.7", "versionCode": 107, "date": "2026-12-23", "notes": "· 指数横幅照搬OKX行情页代码规格：卡底/字号/间距/右缘渐隐", "apk_url": "https://cdn.jsdelivr.net/gh/azhi666777/xuangu-data@b91d0c238552/xuangu.apk"}
+{"version": "1.0.8", "versionCode": 108, "date": "2026-12-23", "notes": "· K线修复：触摸十字线不再跳走、拖动/缩放正常\n· 顶部价格不随周/月周期变，指数不带美元符号\n· 周期栏不再溢出，高低点标注，最新价标签", "apk_url": "https://cdn.jsdelivr.net/gh/azhi666777/xuangu-data@72c109f23589/xuangu.apk"}
