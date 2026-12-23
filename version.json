@@ -1,1 +1,1 @@
-{"version": "1.0.6", "versionCode": 106, "date": "2026-12-23", "notes": "· 修数据加载失败：断网也能用内嵌数据进列表，联网失败不清数据", "apk_url": "https://cdn.jsdelivr.net/gh/azhi666777/xuangu-data@c083400e7b05/xuangu.apk"}
+{"version": "1.0.7", "versionCode": 107, "date": "2026-12-23", "notes": "· 指数横幅照搬OKX行情页代码规格：卡底/字号/间距/右缘渐隐", "apk_url": "https://cdn.jsdelivr.net/gh/azhi666777/xuangu-data@b91d0c238552/xuangu.apk"}
