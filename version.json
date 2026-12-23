@@ -1,1 +1,1 @@
-{"version":"1.0.1","versionCode":101,"date":"2026-12-23","notes":"· 新增内置版本更新：有新版弹窗提示\n· 修复返回键：详情页返回列表，不再直接退出","apk_url":"https://cdn.jsdelivr.net/gh/azhi666777/xuangu-data@main/xuangu.apk"}
+{"version": "1.0.2", "versionCode": 102, "date": "2026-12-23", "notes": "· 修复打不开：打包漏了内部类导致启动崩溃\n· 功能与选股空间对齐：全部/A股/美股、前五/自选、筛选抽屉全维度、12字段排序、2-3只对比、今日变化、风险徽章、大盘/股票池卡、逆市集中提示、K线均线开关与缩放", "apk_url": "https://cdn.jsdelivr.net/gh/azhi666777/xuangu-data@main/xuangu.apk"}
