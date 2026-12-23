@@ -1,1 +1,1 @@
-{"version": "1.0.9", "versionCode": 109, "date": "2026-12-23", "notes": "· 美股K线修复：换东财前复权数据源（腾讯美股接口只返回2根）\n· 更新弹窗多源重试，发版必弹窗", "apk_url": "https://cdn.jsdelivr.net/gh/azhi666777/xuangu-data@b1c3bb633b36/xuangu.apk"}
+{"version": "1.0.10", "versionCode": 110, "date": "2026-12-23", "notes": "· 美股K线修复：换东财前复权数据源（腾讯美股接口只返回2根）\n· 美股/恒生指数K线一并修复\n· 更新弹窗多源重试，发版必弹窗", "apk_url": "https://cdn.jsdelivr.net/gh/azhi666777/xuangu-data@fb760cdbe44a/xuangu.apk"}
