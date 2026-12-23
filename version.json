@@ -1,1 +1,1 @@
-{"version": "1.0.2", "versionCode": 102, "date": "2026-12-23", "notes": "· 修复打不开：打包漏了内部类导致启动崩溃\n· 功能与选股空间对齐：全部/A股/美股、前五/自选、筛选抽屉全维度、12字段排序、2-3只对比、今日变化、风险徽章、大盘/股票池卡、逆市集中提示、K线均线开关与缩放", "apk_url": "https://cdn.jsdelivr.net/gh/azhi666777/xuangu-data@main/xuangu.apk"}
+{"version": "1.0.3", "versionCode": 103, "date": "2026-12-23", "notes": "· 持仓：手动添加买入价/股数，自动算浮动盈亏，A股美股分开汇总\n· 自选/持仓提醒：单日涨跌超5%或跌破200日线弹窗\n· 历史期切换：可看前几期名单（早期仅前五，全量逐日积累）\n· 全部候选带公司财报摘要\n· 顶部10大指数横幅滑动，点进指数K线", "apk_url": "https://cdn.jsdelivr.net/gh/azhi666777/xuangu-data@main/xuangu.apk"}
