@@ -1,1 +1,1 @@
-{"version": "1.0.5", "versionCode": 105, "date": "2026-12-23", "notes": "· 修掉预设行下方一大块空白，列表紧跟预设\n· 股票名称不再截断成一个字，名称列加宽可换行\n· 风险徽章改横排小字，不再竖排挤压", "apk_url": "https://cdn.jsdelivr.net/gh/azhi666777/xuangu-data@8bf329184003/xuangu.apk"}
+{"version": "1.0.6", "versionCode": 106, "date": "2026-12-23", "notes": "· 修数据加载失败：断网也能用内嵌数据进列表，联网失败不清数据", "apk_url": "https://cdn.jsdelivr.net/gh/azhi666777/xuangu-data@c083400e7b05/xuangu.apk"}
