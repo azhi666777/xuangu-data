@@ -1,1 +1,1 @@
-{"version": "1.0.17", "versionCode": 117, "date": "2026-12-24", "notes": "· 数据与更新走Gitee国内直连，不开VPN也能下", "apk_url": "https://gitee.com/naimuse/xuangu-data/raw/master/xuangu.apk"}
+{"version": "1.0.18", "versionCode": 118, "date": "2026-12-24", "notes": "· K线盘中实时刷新（每8秒更新最后一根和顶部价格，非交易时段停）\n· 大盘指数横幅实时刷新\n· 首页加重要新闻板块（东财快讯5条，点开看摘要和原文）", "apk_url": "https://gitee.com/naimuse/xuangu-data/raw/master/xuangu.apk"}
