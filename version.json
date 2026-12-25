@@ -1,1 +1,1 @@
-{"version": "1.0.21", "versionCode": 121, "date": "2026-12-26", "notes": "· 底栏滑动胶囊动效，图标弹跳放大\n· 左右滑动手势切换页签，页面跟随滑动过渡", "apk_url": "https://gitee.com/naimuse/xuangu-data/raw/master/xuangu.apk"}
+{"version": "1.0.22", "versionCode": 122, "date": "2026-12-26", "notes": "· 新增桌面小组件：大盘指数+逆市Top3，长按桌面→小组件→选股添加\n· 修复底栏滑动手势冲突与安全区挤压", "apk_url": "https://gitee.com/naimuse/xuangu-data/raw/master/xuangu.apk"}
