@@ -1,1 +1,1 @@
-{"version": "1.0.22", "versionCode": 122, "date": "2026-12-26", "notes": "· 新增桌面小组件：大盘指数+逆市Top3，长按桌面→小组件→选股添加\n· 修复底栏滑动手势冲突与安全区挤压", "apk_url": "https://gitee.com/naimuse/xuangu-data/raw/master/xuangu.apk"}
+{"version": "1.0.23", "versionCode": 123, "date": "2026-12-26", "notes": "· 修复底栏滑动手势冲突与安全区挤压\n· 修复滑动胶囊定位、弹窗与对比表横滑误触", "apk_url": "https://gitee.com/naimuse/xuangu-data/raw/master/xuangu.apk"}
