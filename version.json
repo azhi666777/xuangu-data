@@ -1,1 +1,1 @@
-{"version": "1.0.20", "versionCode": 120, "date": "2026-12-24", "notes": "· 数据防回退：多源取最新，旧数据不覆盖新\n· 持仓行情缺失不再假装零盈亏\n· 安全加固+稳定性修复（GPT审查第一轮）", "apk_url": "https://gitee.com/naimuse/xuangu-data/raw/master/xuangu.apk"}
+{"version": "1.0.21", "versionCode": 121, "date": "2026-12-26", "notes": "· 底栏滑动胶囊动效，图标弹跳放大\n· 左右滑动手势切换页签，页面跟随滑动过渡", "apk_url": "https://gitee.com/naimuse/xuangu-data/raw/master/xuangu.apk"}
