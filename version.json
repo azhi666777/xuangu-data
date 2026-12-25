@@ -1,1 +1,1 @@
-{"version": "1.0.23", "versionCode": 123, "date": "2026-12-26", "notes": "· 修复底栏滑动手势冲突与安全区挤压\n· 修复滑动胶囊定位、弹窗与对比表横滑误触", "apk_url": "https://gitee.com/naimuse/xuangu-data/raw/master/xuangu.apk"}
+{"version": "1.0.24", "versionCode": 124, "date": "2026-12-26", "notes": "· 左右滑动跟手过渡：页面与底栏胶囊同步滑动，松手切页或回弹\n· 手势方向锁定，修复上滑加载误触，下拉刷新与加载更多需明确操作\n· 修复底栏滑动手势冲突与安全区挤压", "apk_url": "https://gitee.com/naimuse/xuangu-data/raw/master/xuangu.apk"}
