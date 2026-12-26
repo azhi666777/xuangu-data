@@ -1,1 +1,1 @@
-{"version": "1.0.61", "versionCode": 161, "date": "2026-12-26", "notes": "· 虚拟列表+预渲染，滑动切页更丝滑", "apk_url": "https://gcore.jsdelivr.net/gh/azhi666777/xuangu-data@c8cfab4a847f/xuangu.apk"}
+{"version": "1.0.62", "versionCode": 162, "date": "2026-12-26", "notes": "· 修复更新检查被慢源拖住：并行竞速+短超时，弹窗秒出", "apk_url": "https://gcore.jsdelivr.net/gh/azhi666777/xuangu-data@320a64841a16/xuangu.apk"}
