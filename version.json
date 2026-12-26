@@ -1,1 +1,1 @@
-{"apk_url": "https://gcore.jsdelivr.net/gh/azhi666777/xuangu-data@fab520232cf9/xuangu.apk", "date": "2026-12-27", "notes": "· 底栏新增「基金」页签（开发中占位），长线/逆市/基金/持仓四项", "version": "1.0.75", "versionCode": 175}
+{"apk_url": "https://gcore.jsdelivr.net/gh/azhi666777/xuangu-data@eb8d15a34f6a/xuangu.apk", "date": "2026-12-27", "notes": "· 底栏新增「基金」页签（开发中占位）\n· 修更新下载：后台服务下载，划掉App不中断，断点续传，重开自动恢复", "version": "1.0.76", "versionCode": 176}
