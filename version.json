@@ -1,1 +1,1 @@
-{"version": "1.0.62", "versionCode": 162, "date": "2026-12-26", "notes": "· 修复更新检查被慢源拖住：并行竞速+短超时，弹窗秒出", "apk_url": "https://gcore.jsdelivr.net/gh/azhi666777/xuangu-data@ed7c951067bd/xuangu.apk"}
+{"version": "1.0.63", "versionCode": 163, "date": "2026-12-26", "notes": "· 账号同步：我的页登录后自选/持仓/提醒自动同步，换手机登录恢复", "apk_url": "https://gcore.jsdelivr.net/gh/azhi666777/xuangu-data@68fd01ca750e/xuangu.apk"}
