@@ -1,1 +1,1 @@
-{"version": "1.0.59", "versionCode": 159, "date": "2026-12-26", "notes": "· 删对比功能\n· 全按键丝滑过渡动画\n· 更新源切jsDelivr防降级", "apk_url": "https://gcore.jsdelivr.net/gh/azhi666777/xuangu-data@26bf2970caa2/xuangu.apk"}
+{"version": "1.0.60", "versionCode": 160, "date": "2026-12-26", "notes": "· 后端上Cloudflare，数据拉取更快更稳", "apk_url": "https://gcore.jsdelivr.net/gh/azhi666777/xuangu-data@9cb5082b7c75/xuangu.apk"}
