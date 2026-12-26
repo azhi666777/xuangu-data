@@ -1,1 +1,1 @@
-{"version": "1.0.60", "versionCode": 160, "date": "2026-12-26", "notes": "· 后端上Cloudflare，数据拉取更快更稳", "apk_url": "https://gcore.jsdelivr.net/gh/azhi666777/xuangu-data@9cb5082b7c75/xuangu.apk"}
+{"version": "1.0.61", "versionCode": 161, "date": "2026-12-26", "notes": "· 虚拟列表+预渲染，滑动切页更丝滑", "apk_url": "https://gcore.jsdelivr.net/gh/azhi666777/xuangu-data@c8cfab4a847f/xuangu.apk"}
