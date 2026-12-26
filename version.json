@@ -1,1 +1,1 @@
-{"version": "1.0.40", "versionCode": 140, "date": "2026-12-26", "notes": "· 右半开发中奶龙卡，表情包扩到211张含动图", "apk_url": "https://gitee.com/naimuse/xuangu-data/raw/master/xuangu.apk"}
+{"version": "1.0.42", "versionCode": 142, "date": "2026-12-26", "notes": "· 左右滑切页流畅深修：单段过渡、跟手1:1、列表渲染减负\n· 新闻改底部弹层，不再撑爆布局\n· 奶蛙表情包扩到214张含36动图（删奶龙图）", "apk_url": "https://gitee.com/naimuse/xuangu-data/raw/master/xuangu.apk"}
