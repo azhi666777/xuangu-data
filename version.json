@@ -1,1 +1,1 @@
-{"apk_url": "https://gcore.jsdelivr.net/gh/azhi666777/xuangu-data@eb8d15a34f6a/xuangu.apk", "date": "2026-12-27", "notes": "· 底栏新增「基金」页签（开发中占位）\n· 修更新下载：后台服务下载，划掉App不中断，断点续传，重开自动恢复", "version": "1.0.76", "versionCode": 176}
+{"apk_url": "https://gcore.jsdelivr.net/gh/azhi666777/xuangu-data@e4741277cced/xuangu.apk", "date": "2026-12-27", "notes": "· 修更新安装不了：下载包哈希+签名硬校验，坏包自动清除重下\n· 底栏基金页签（开发中）", "version": "1.0.77", "versionCode": 177, "sha256": "36b56ff7c1938cdac7d2ce413fef86d2c590f07342b5bed7426078e73a6b7ac2", "size": 9765581}
